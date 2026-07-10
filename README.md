@@ -3,6 +3,7 @@
 This repository contains an end-to-end **Insurance Claims Analytics** data engineering project built with **Azure Databricks, PySpark, Spark SQL, Delta Lake, and Azure Data Lake Storage**.
 
 The project uses a **Medallion Architecture** to process raw insurance data from Bronze to Silver to Gold layers and generate business KPIs for claim analysis.
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/aa45cc5d-dfb7-4f2b-bd5e-de6efd5f3971" />
 
 ---
 
