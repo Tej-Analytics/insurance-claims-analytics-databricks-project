@@ -1,0 +1,14 @@
+project_name: insurance_claims_analytics
+catalog: hive_metastore
+schema: insurance_lakehouse
+
+paths:
+  bronze_customers: abfss://<container>@<storage-account>.dfs.core.windows.net/insurance/bronze/customer/customers.parquet
+  bronze_policies: abfss://<container>@<storage-account>.dfs.core.windows.net/insurance/bronze/policy/policies.parquet
+  bronze_claims: abfss://<container>@<storage-account>.dfs.core.windows.net/insurance/bronze/claim/claims.parquet
+
+tables:
+  silver_customers: silver_customers
+  silver_policies: silver_policies
+  silver_claims: silver_claims
+  gold_claims_summary: gold_insurance_claims_summary

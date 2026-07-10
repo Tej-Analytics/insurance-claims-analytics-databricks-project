@@ -1,0 +1,6 @@
+policy_id,cust_id,policy_Type,status,Start_Date,Coverage_Amount
+P1001,101,health,active,01/01/2024,500000
+P1002,102,life,active,15/02/2024,1000000
+P1003,103,vehicle,inactive,20/03/2023,300000
+P1004,104,health,active,10/04/2024,750000
+P1005,105,travel,active,25/05/2024,200000

@@ -1,0 +1,6 @@
+claim_id,policy_id,claim_date,claim_amount,status
+C9001,P1001,2024-07-10,45000,approved
+C9002,P1001,2024-08-02,12000,rejected
+C9003,P1002,2024-09-11,150000,approved
+C9004,P1004,2024-10-15,85000,approved
+C9005,P1005,2024-11-03,20000,pending

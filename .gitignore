@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Databricks / Spark
+.dbc
+.databricks/
+.spark-warehouse/
+metastore_db/
+derby.log
+*.parquet
+*.delta
+_delta_log/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets and credentials
+*.pem
+*.key
+secrets.*
+config.local.*
+
+# Large raw data files
+/data/raw/
+/data/bronze/
+/data/silver/
+/data/gold/
